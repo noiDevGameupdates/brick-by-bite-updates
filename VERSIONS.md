@@ -5,3 +5,4 @@
 - Version 3.2, the fish is a weapon now
 - Version 3.3, Mason has a lot to say
 - Version 3.4, these rocks are now legally explosive
+- Version 3.4.1, who turned the sun back on
