@@ -1,2 +1,3 @@
 - Version 3.0, now it delivers itself
 - Version 3.0, zombies now come with free delivery
+- Version 3.0.1, the screen finally woke up
