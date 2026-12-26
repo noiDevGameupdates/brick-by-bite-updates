@@ -4,3 +4,4 @@
 - Version 3.1, the zombies got a sewing machine
 - Version 3.2, the fish is a weapon now
 - Version 3.3, Mason has a lot to say
+- Version 3.4, these rocks are now legally explosive
