@@ -8,3 +8,4 @@
 - Version 3.4.1, who turned the sun back on
 - Version 3.5, nobody dies on the job anymore
 - Version 3.6, Mason brought blueprints and everyone else brought problems
+- Version 3.7 for mobile, now with more chewing
