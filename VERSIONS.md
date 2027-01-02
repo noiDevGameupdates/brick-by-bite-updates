@@ -10,3 +10,4 @@
 - Version 3.6, Mason brought blueprints and everyone else brought problems
 - Version 3.7 for mobile, now with more chewing
 - Version 3.7 for Windows, chewing included
+- Version 3.8 for mobile, the stones grew trees
