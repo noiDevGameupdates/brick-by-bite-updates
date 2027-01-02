@@ -13,3 +13,4 @@
 - Version 3.8 for mobile, the stones grew trees
 - Version 3.8 for Windows, some gardening was done
 - Version 3.9 for mobile, the stones got a glow-up
+- Version 3.9 for Windows, stones now wearing outfits
